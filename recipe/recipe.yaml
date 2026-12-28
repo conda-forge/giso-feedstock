@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "1.0.2"
+  version: "1.1.0"
 
 package:
   name: giso
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/giso/giso-${{ version }}.tar.gz
-  sha256: 26af4dab78423f548b0e451dc2e6213768632a2126cc62666920ca6fdb47400e
+  sha256: b0ad84b3df78fd121924bcf11eb0c0caf0a93345706e63433f8063e0bd3abe29
 
 build:
   number: 0
